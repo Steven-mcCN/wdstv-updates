@@ -29,13 +29,14 @@ wdstv-updates/
 
 实测（2026-12-26）InfinityFree 对非浏览器请求的 JSON / APK / HTML / PHP 返回 `/aes.js` 挑战页，App 无法直接读取；因此清单托管到独立静态源（GitHub 公开仓库 + jsDelivr 主 / raw 备），APK 下载仍交给系统浏览器访问 `https://wdstv.wuaze.com/downloads/...`。
 
-## 首次启用
+## 已上线（2026-12-26）
 
-本地目录已 `git init -b main` 并完成首次提交（`init: 7 baseline update manifests (schema v1)`），`.git` 为本地仓库，尚未推送。
+仓库已创建并推送（公开，`main` 分支，含 `README.md` 与 7 份基线清单），`check_update_source.py --purge` 已确认 14/14 端点 PASS。之后发版只需按「每次发版」更新对应清单。
 
-1. 用户在已打开的 Edge 登录 GitHub（账号 `Steven-mcCN`）。
-2. 在该账号下创建公开仓库 `wdstv-updates`：不勾选 Add a README / .gitignore / license（保持空仓库，避免首次 push 冲突）。
-3. 推送本目录（需要本机完成 GitHub 身份验证；也可由官网 Agent 用已登录浏览器上传 `README.md` 与 `updates/*.json`）：
+首次启用留档：
+
+1. 本机 Edge 登录 GitHub 账号 `Steven-mcCN`，创建公开空仓库 `wdstv-updates`（不勾选 Add a README / .gitignore / license）。
+2. 推送本目录（本机用 Git Credential Manager 完成 GitHub 身份验证）：
 
    ```bash
    cd C:\Users\herob\WorkBuddy\wdstv-updates

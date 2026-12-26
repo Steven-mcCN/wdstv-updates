@@ -2,7 +2,7 @@
 
 Wdstv Software 的**更新清单**仓库（只含 JSON 清单；不含 APK、不含密钥、不含网站代码）。
 
-- 线上仓库：https://github.com/213LD/wdstv-updates （公开，默认分支 `main`）
+- 线上仓库：https://github.com/Steven-mcCN/wdstv-updates （公开，默认分支 `main`）
 - 规范全文：`C:\Users\herob\WorkBuddy\Wdstv软件-版本号与联网更新规范.md`
 - 本地清单校验：`C:\Users\herob\WorkBuddy\2026-12-19-17-50-24\tools\validate_manifest.py`
 - 线上源检查：`C:\Users\herob\WorkBuddy\2026-12-19-17-50-24\tools\check_update_source.py`
@@ -33,13 +33,13 @@ wdstv-updates/
 
 本地目录已 `git init -b main` 并完成首次提交（`init: 7 baseline update manifests (schema v1)`），`.git` 为本地仓库，尚未推送。
 
-1. 用户在已打开的 Edge 登录 GitHub（账号 `213LD`）。
+1. 用户在已打开的 Edge 登录 GitHub（账号 `Steven-mcCN`）。
 2. 在该账号下创建公开仓库 `wdstv-updates`：不勾选 Add a README / .gitignore / license（保持空仓库，避免首次 push 冲突）。
 3. 推送本目录（需要本机完成 GitHub 身份验证；也可由官网 Agent 用已登录浏览器上传 `README.md` 与 `updates/*.json`）：
 
    ```bash
    cd C:\Users\herob\WorkBuddy\wdstv-updates
-   git remote add origin https://github.com/213LD/wdstv-updates.git   # 已存在 origin 则跳过
+   git remote add origin https://github.com/Steven-mcCN/wdstv-updates.git   # 已存在 origin 则跳过
    git push -u origin main
    ```
 
@@ -50,12 +50,12 @@ wdstv-updates/
    python C:\Users\herob\WorkBuddy\2026-12-19-17-50-24\tools\check_update_source.py --purge   # 先触发 jsDelivr 刷新再查
    ```
 
-   全部 PASS 才算更新源就绪。`--purge` 通过 `https://purge.jsdelivr.net/gh/213LD/wdstv-updates@main/updates/<appId>.json` 刷新缓存。
+   全部 PASS 才算更新源就绪。`--purge` 通过 `https://purge.jsdelivr.net/gh/Steven-mcCN/wdstv-updates@main/updates/<appId>.json` 刷新缓存。
 
 App 端固定两个地址（写在各 App 唯一的 `UPDATE_ENDPOINTS` 常量里，按顺序回退）：
 
-- 主：`https://cdn.jsdelivr.net/gh/213LD/wdstv-updates@main/updates/<appId>.json`
-- 备：`https://raw.githubusercontent.com/213LD/wdstv-updates/main/updates/<appId>.json`
+- 主：`https://cdn.jsdelivr.net/gh/Steven-mcCN/wdstv-updates@main/updates/<appId>.json`
+- 备：`https://raw.githubusercontent.com/Steven-mcCN/wdstv-updates/main/updates/<appId>.json`
 
 ## 每次发版
 
@@ -77,6 +77,6 @@ App 端固定两个地址（写在各 App 唯一的 `UPDATE_ENDPOINTS` 常量里
    git push
    ```
 
-   推送后浏览器访问 `https://purge.jsdelivr.net/gh/213LD/wdstv-updates@main/updates/<appId>.json` 触发刷新（或直接跑 `check_update_source.py --purge`）。
+   推送后浏览器访问 `https://purge.jsdelivr.net/gh/Steven-mcCN/wdstv-updates@main/updates/<appId>.json` 触发刷新（或直接跑 `check_update_source.py --purge`）。
 
 5. 跑 `check_update_source.py` 确认全部 PASS；再打开 `https://wdstv.wuaze.com/` 确认页面正常（无需测试下载）。

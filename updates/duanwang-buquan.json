@@ -7,8 +7,8 @@
     "versionCode": 10001,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 11702258,
-    "sha256": "397c8f27873ede1407cd1143d086d4b608605d815ddb2ec886d16a1d192f7873",
+    "sizeBytes": 6525379,
+    "sha256": "c3828b0475cde230593eb5760b9fb399c46cf16cd29fb3f6d1aa33a872b1749d",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=duanwang-buquan",
     "changelog": [
       "新增联网检查更新：每次启动自动检查一次，也可在首页「更多」菜单手动检查。",

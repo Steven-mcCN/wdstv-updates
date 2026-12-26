@@ -3,17 +3,16 @@
   "appId": "watch-assistant-phone",
   "packageName": "com.wdstv.watchassistant",
   "latest": {
-    "versionName": "1.0.2",
-    "versionCode": 10002,
+    "versionName": "1.0.3",
+    "versionCode": 10003,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 50878107,
-    "sha256": "0514ff7b1b3b791572b3e133e033be3a542a4ddb4a38f4fbf83f6c990a4798e1",
+    "sizeBytes": 50878131,
+    "sha256": "ef0866f833070a4aaa9e01e91e83061e605276199de066af09f9fcf599bab4cb",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant-phone",
     "changelog": [
-      "反向传输改为手机端主动浏览：新增「手表文件」页，自动读取手表文件清单并支持按图片、视频、其他筛选。",
-      "图片与视频显示缩略图，点按可全屏预览，支持勾选单个或多个文件下载到手机。",
-      "图片与视频下载后直接存入系统相册，其余文件保存到 Download/手表助手。"
+      "修复全屏预览底部按钮被系统导航栏裁切的问题。",
+      "修复切到小窗或回到大屏时页面重载、状态丢失的问题。"
     ]
   }
 }

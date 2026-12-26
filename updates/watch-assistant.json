@@ -5,16 +5,15 @@
   "latest": {
     "versionName": "1.0.0",
     "versionCode": 1,
-    "releaseDate": "2026-12-11",
+    "releaseDate": "2026-12-26",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 12172290,
-    "sha256": "e90e1364e6a48b8b7d7675e2cf1eb5d4a6bb6baeb3e78aca16c6bf80c87526d4",
+    "sizeBytes": 8702505,
+    "sha256": "08f730286522ae1ef4fc3c928194cc588e8f953a8cf819a42c92cd0b6b87bf1e",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "支持本地音乐与视频播放，提供封面、歌曲信息与长按删除。",
-      "内置网易云 .ncm 本地解密与授权目录扫描。",
-      "支持 Wi-Fi 与蓝牙双通道导入，并提供传输进度反馈。",
-      "针对手表圆屏、方屏适配小屏界面与深浅色主题。"
+      "首页音乐与视频合并为统一「媒体」入口，点进去再分音乐和视频标签。",
+      "新增「发送到手机」页，手表选文件发起传输，手机确认后再发送。",
+      "反向传输同时支持 Wi-Fi 与蓝牙通道，并显示发送进度与状态。"
     ]
   }
 }

@@ -3,17 +3,17 @@
   "appId": "watch-assistant-phone",
   "packageName": "com.wdstv.watchassistant",
   "latest": {
-    "versionName": "1.0.1",
-    "versionCode": 10001,
+    "versionName": "1.0.2",
+    "versionCode": 10002,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 50861719,
-    "sha256": "8d813d34b69a186837cb548730d04bdae20b85ba95fbf211af8a104500d2385d",
+    "sizeBytes": 50878107,
+    "sha256": "0514ff7b1b3b791572b3e133e033be3a542a4ddb4a38f4fbf83f6c990a4798e1",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant-phone",
     "changelog": [
-      "新增联网检查更新：每次启动自动检查一次，也可在设置页「关于与更新」手动检查。",
-      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。",
-      "检查更新加入 10 秒超时保护，失败时在屏幕顶部提示「检查更新未成功」。"
+      "反向传输改为手机端主动浏览：新增「手表文件」页，自动读取手表文件清单并支持按图片、视频、其他筛选。",
+      "图片与视频显示缩略图，点按可全屏预览，支持勾选单个或多个文件下载到手机。",
+      "图片与视频下载后直接存入系统相册，其余文件保存到 Download/手表助手。"
     ]
   }
 }

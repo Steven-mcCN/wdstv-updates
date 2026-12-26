@@ -3,16 +3,17 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.0.1",
-    "versionCode": 10001,
+    "versionName": "1.0.2",
+    "versionCode": 10002,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 8715029,
-    "sha256": "fabf09ba94054a3054944b6a951dc6885f9a06c5ccf804e7f5ef05144c404e96",
+    "sizeBytes": 8706801,
+    "sha256": "159108b57d0b63ff0283019e15c63ccf817f0cfccf9806bf77fd7f100ca2561b",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "新增联网检查更新：每次启动自动检查一次，也可在设置页「版本与更新」手动检查。",
-      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。"
+      "手机端改为主动浏览并下载手表文件，移除手表端「发送到手机」页。",
+      "为图片与视频生成缩略图，供手机端在列表中预览后再下载。",
+      "共享文件清单支持图片、视频、音乐与其他文件分类。"
     ]
   }
 }

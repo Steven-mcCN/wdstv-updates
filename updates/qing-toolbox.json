@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "appId": "qing-toolbox",
+  "packageName": "com.example.myapplication",
+  "latest": {
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "releaseDate": "2026-12-19",
+    "minSupportedVersionCode": 1,
+    "sizeBytes": 51032259,
+    "sha256": "be3a8edf7938a6762fc957d5dffd9f292a437ee6d1ae79e24c5765d1241fc5b3",
+    "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=qing-toolbox",
+    "changelog": [
+      "集成 42 款常用工具，覆盖计算换算、时间日期、编码文本、测量与资讯入口。",
+      "提供多彩、简洁、液态三套主题与独立明暗切换，支持收藏与书签。",
+      "加入计时悬浮窗、目标时间倒计时与火锅计时器，支持多计时器并行和自定义菜式时长。"
+    ]
+  }
+}

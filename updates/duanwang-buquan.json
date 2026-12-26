@@ -3,18 +3,17 @@
   "appId": "duanwang-buquan",
   "packageName": "com.duanwang.buquan",
   "latest": {
-    "versionName": "1.0.0",
-    "versionCode": 1,
-    "releaseDate": "2026-12-20",
+    "versionName": "1.0.1",
+    "versionCode": 10001,
+    "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 6505983,
-    "sha256": "82f98a5391d1b8686ab073f3458bfef6c76a96996260b2fee79a238d560097ac",
-    "downloadUrl": "https://wdstv.wuaze.com/downloads/duanwang-buquan.apk",
+    "sizeBytes": 11702258,
+    "sha256": "397c8f27873ede1407cd1143d086d4b608605d815ddb2ec886d16a1d192f7873",
+    "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=duanwang-buquan",
     "changelog": [
-      "汇总近 7 天重大新闻与抖音、B 站热梗，支持按平台、分区和时间范围筛选。",
-      "支持检测并调起抖音各版本与 B 站客户端，未安装时改用浏览器打开。",
-      "加入本地缓存、随包新闻快照与收藏快照，断网时仍可查看已补全的内容。",
-      "提供多彩、简洁、液态三种主题与明暗切换，适配不同阅读习惯。"
+      "新增联网检查更新：每次启动自动检查一次，也可在首页「更多」菜单手动检查。",
+      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。",
+      "检查更新加入 10 秒超时保护，失败时在屏幕顶部提示「检查更新未成功」。"
     ]
   }
 }

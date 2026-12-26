@@ -3,18 +3,17 @@
   "appId": "watch-assistant-phone",
   "packageName": "com.wdstv.watchassistant",
   "latest": {
-    "versionName": "1.0.0",
-    "versionCode": 1,
-    "releaseDate": "2026-12-26",
+    "versionName": "1.0.1",
+    "versionCode": 10001,
+    "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 50828947,
-    "sha256": "c748784aa58dea254d022ddb16bc2a6f91d6580981e629b54611499d0f8f331d",
+    "sizeBytes": 50861719,
+    "sha256": "8d813d34b69a186837cb548730d04bdae20b85ba95fbf211af8a104500d2385d",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant-phone",
     "changelog": [
-      "首页去搜索栏，改为显示具体设备名与连接方式的设备状态卡，点按直达连接页。",
-      "首页主区域整合为「手表管理」单一栏目，连接页合并 Wi-Fi 与蓝牙切换。",
-      "音乐与视频上传合并为「媒体上传」，手表端按扩展名自动识别。",
-      "反向传输改为手表选文件发起、手机弹出「手表想发送文件」确认后接收。"
+      "新增联网检查更新：每次启动自动检查一次，也可在设置页「关于与更新」手动检查。",
+      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。",
+      "检查更新加入 10 秒超时保护，失败时在屏幕顶部提示「检查更新未成功」。"
     ]
   }
 }

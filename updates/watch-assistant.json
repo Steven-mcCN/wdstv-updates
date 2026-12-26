@@ -3,17 +3,16 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.0.0",
-    "versionCode": 1,
-    "releaseDate": "2026-12-26",
+    "versionName": "1.0.1",
+    "versionCode": 10001,
+    "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 8702505,
-    "sha256": "08f730286522ae1ef4fc3c928194cc588e8f953a8cf819a42c92cd0b6b87bf1e",
+    "sizeBytes": 8715029,
+    "sha256": "fabf09ba94054a3054944b6a951dc6885f9a06c5ccf804e7f5ef05144c404e96",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "首页音乐与视频合并为统一「媒体」入口，点进去再分音乐和视频标签。",
-      "新增「发送到手机」页，手表选文件发起传输，手机确认后再发送。",
-      "反向传输同时支持 Wi-Fi 与蓝牙通道，并显示发送进度与状态。"
+      "新增联网检查更新：每次启动自动检查一次，也可在设置页「版本与更新」手动检查。",
+      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。"
     ]
   }
 }

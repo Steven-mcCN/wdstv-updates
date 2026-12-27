@@ -3,17 +3,16 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.0.2",
-    "versionCode": 10002,
+    "versionName": "1.1.0",
+    "versionCode": 10100,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 8706801,
-    "sha256": "159108b57d0b63ff0283019e15c63ccf817f0cfccf9806bf77fd7f100ca2561b",
+    "sizeBytes": 8710681,
+    "sha256": "f9c49457ae066663c1ade3066690546b5f64297e5063415596332eab6cde48eb",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "手机端改为主动浏览并下载手表文件，移除手表端「发送到手机」页。",
-      "为图片与视频生成缩略图，供手机端在列表中预览后再下载。",
-      "共享文件清单支持图片、视频、音乐与其他文件分类。"
+      "首页新增独立「连接」标签，集中放置 Wi-Fi 与蓝牙开关、服务地址、传输进度和连接日志。",
+      "「导入媒体」页专注本地 .ncm 文件夹扫描导入，不再堆放连接开关。"
     ]
   }
 }

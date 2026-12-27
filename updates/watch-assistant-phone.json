@@ -3,16 +3,16 @@
   "appId": "watch-assistant-phone",
   "packageName": "com.wdstv.watchassistant",
   "latest": {
-    "versionName": "1.0.3",
-    "versionCode": 10003,
+    "versionName": "1.1.0",
+    "versionCode": 10100,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 50878131,
-    "sha256": "ef0866f833070a4aaa9e01e91e83061e605276199de066af09f9fcf599bab4cb",
+    "sizeBytes": 50894515,
+    "sha256": "3a161b4a8ced7a2aed8d7db5e7b2e190f836db8e54922209e8574c1d53f5002f",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant-phone",
     "changelog": [
-      "修复全屏预览底部按钮被系统导航栏裁切的问题。",
-      "修复切到小窗或回到大屏时页面重载、状态丢失的问题。"
+      "修复首页连接卡片在断开连接或大退重开后仍误显示已连接的问题，改为实时探测真实连接状态。",
+      "连接手表页改版：顶部大卡片展示手表模型、名称与连接状态，下方整合使用指南、媒体上传、手表文件入口及 Wi-Fi / 蓝牙分组设置。"
     ]
   }
 }

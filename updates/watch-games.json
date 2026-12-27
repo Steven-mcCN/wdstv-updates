@@ -3,16 +3,18 @@
   "appId": "watch-games",
   "packageName": "com.wdstv.watchgames",
   "latest": {
-    "versionName": "1.0.1",
-    "versionCode": 10001,
+    "versionName": "1.1.0",
+    "versionCode": 10100,
     "releaseDate": "2026-12-27",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 6086257,
-    "sha256": "41c292b7dbac2d66e33ffaa5b1e38308457009831096bb5fac3dadeb59686836",
+    "sizeBytes": 6143261,
+    "sha256": "613400909cfdf3035badce887efa3b931e274207ad3067ca6e0e01a6eaf9035d",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/watch-games.apk",
     "changelog": [
-      "新增联网检查更新：每次启动自动检查一次，也可在设置页手动检查，发现新版可跳转下载。",
-      "新增网络权限，仅用于读取更新清单，游戏仍可离线游玩，不登录也不上传成绩。"
+      "新增水管倒水、接水管、数字华容道、汉诺塔与合成大西瓜 5 款游戏，总数达 14 款。",
+      "水管倒水与接水管记录最高通关数，数字华容道记录最快用时与步数，汉诺塔记录最少步数。",
+      "水管倒水支持撤销，接水管可切换顺逆时针旋转，汉诺塔支持撤销与违规红闪提示。",
+      "修复计时类最佳成绩未按更短用时更新的问题，通关后会正确刷新最快纪录。"
     ]
   }
 }

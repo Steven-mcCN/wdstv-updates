@@ -3,18 +3,17 @@
   "appId": "watch-games",
   "packageName": "com.wdstv.watchgames",
   "latest": {
-    "versionName": "1.2.0",
-    "versionCode": 10200,
-    "releaseDate": "2026-12-27",
+    "versionName": "1.2.1",
+    "versionCode": 10201,
+    "releaseDate": "2026-12-31",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 6176025,
-    "sha256": "99ab22266fcb9c2898351246c75904c445e1e8ce8ad838f69b398a2a841aad70",
+    "sizeBytes": 6178841,
+    "sha256": "a49756931d39564b1aad40c36d49c993bd39043fa2bc4df583aedd02d1ff38a1",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/watch-games.apk",
     "changelog": [
-      "新增 2D 台球：9 颗号码球菱形开球，拖动瞄准与力度控制、幽灵球预测线、六袋口与清台结算。",
-      "修复合成大西瓜几乎无法合成、接水管重置后开局朝向被覆盖、水管倒水撤销未保存、数字华容道后台仍计时、汉诺塔非法落点丢失选中等问题。",
-      "重做 5 款新游戏的画面与手感：棋盘自适应屏幕，加入玻璃试管、水流脉冲、立体方块圆盘、水果表情与合成爆点。",
-      "修复计时类最佳成绩的写入逻辑，多模式切换后仍能正确刷新最快纪录。"
+      "整体字号放大并加高标题栏、分数条与弹窗，低分辨率小屏上更易读。",
+      "设置页重做：开关、说明与确认弹窗文字加大，按钮更易点按。",
+      "「清空游戏记录」改为默认折叠，点开后再按游戏逐项清除。"
     ]
   }
 }

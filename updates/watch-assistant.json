@@ -3,19 +3,17 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.2.0",
-    "versionCode": 10200,
+    "versionName": "1.3.0",
+    "versionCode": 10300,
     "releaseDate": "2026-12-31",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 9445099,
-    "sha256": "9e0e73eaefc2322e49181c9eb3298e1a34c8d1abb2be671e3b72db0bf48cee86",
+    "sizeBytes": 9457043,
+    "sha256": "4715e90597eab7877954bfc011b0d9d68d4c9f34263a35acd7a9bfbeb2a06d1e",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "音乐与视频拆成独立队列，播完最后一首不再跳到视频；新增顺序、列表循环、单曲循环、随机四档模式。",
-      "导入扫描除 .ncm 外也支持 mp3、flac、m4a、aac、ogg、wav 等常见音频文件。",
-      "新增在线歌词：网易云音乐优先、LRCLIB 兜底，封面与歌词双页切换，逐行高亮、自动滚动、点句跳播与候选切换。",
-      "视频新增横屏按钮，横屏全屏观看、返回键先回竖屏；接入系统媒体会话，耳机遥控可播放、暂停与切歌。",
-      "整体文字放大并加高卡片与按钮，设置页与列表小字在低分辨率小屏上更清晰。"
+      "音乐播放页改版：封面铺满整屏并模糊成磨砂背景，按钮与文字以半透明玻璃样式覆盖其上。",
+      "播放页左滑进入歌词单独显示页，右滑或按返回键回到播放页。",
+      "歌词页新增「下载」按钮，保存离线歌词后断网也能同步显示。"
     ]
   }
 }

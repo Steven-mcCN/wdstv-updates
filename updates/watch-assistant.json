@@ -3,16 +3,19 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.1.0",
-    "versionCode": 10100,
-    "releaseDate": "2026-12-27",
+    "versionName": "1.2.0",
+    "versionCode": 10200,
+    "releaseDate": "2026-12-31",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 8710681,
-    "sha256": "f9c49457ae066663c1ade3066690546b5f64297e5063415596332eab6cde48eb",
+    "sizeBytes": 9445099,
+    "sha256": "9e0e73eaefc2322e49181c9eb3298e1a34c8d1abb2be671e3b72db0bf48cee86",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "首页新增独立「连接」标签，集中放置 Wi-Fi 与蓝牙开关、服务地址、传输进度和连接日志。",
-      "「导入媒体」页专注本地 .ncm 文件夹扫描导入，不再堆放连接开关。"
+      "音乐与视频拆成独立队列，播完最后一首不再跳到视频；新增顺序、列表循环、单曲循环、随机四档模式。",
+      "导入扫描除 .ncm 外也支持 mp3、flac、m4a、aac、ogg、wav 等常见音频文件。",
+      "新增在线歌词：网易云音乐优先、LRCLIB 兜底，封面与歌词双页切换，逐行高亮、自动滚动、点句跳播与候选切换。",
+      "视频新增横屏按钮，横屏全屏观看、返回键先回竖屏；接入系统媒体会话，耳机遥控可播放、暂停与切歌。",
+      "整体文字放大并加高卡片与按钮，设置页与列表小字在低分辨率小屏上更清晰。"
     ]
   }
 }

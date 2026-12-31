@@ -3,17 +3,16 @@
   "appId": "watch-assistant",
   "packageName": "com.wdstv.watchmedia",
   "latest": {
-    "versionName": "1.3.0",
-    "versionCode": 10300,
+    "versionName": "1.3.1",
+    "versionCode": 10301,
     "releaseDate": "2026-12-31",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 9457043,
-    "sha256": "4715e90597eab7877954bfc011b0d9d68d4c9f34263a35acd7a9bfbeb2a06d1e",
+    "sizeBytes": 9460339,
+    "sha256": "d9b392ec9217571d1b90f54bd06b7938bc068679354346de053d64a9c2b69cea",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=watch-assistant",
     "changelog": [
-      "音乐播放页改版：封面铺满整屏并模糊成磨砂背景，按钮与文字以半透明玻璃样式覆盖其上。",
-      "播放页左滑进入歌词单独显示页，右滑或按返回键回到播放页。",
-      "歌词页新增「下载」按钮，保存离线歌词后断网也能同步显示。"
+      "播放页改为清晰封面铺满整屏，不再整屏模糊。",
+      "仅返回、歌词入口与底部播放卡片使用磨砂底，歌词页整页磨砂保证可读。"
     ]
   }
 }

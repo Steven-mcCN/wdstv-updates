@@ -3,17 +3,18 @@
   "appId": "qing-toolbox",
   "packageName": "com.example.myapplication",
   "latest": {
-    "versionName": "1.1.0",
-    "versionCode": 10100,
+    "versionName": "1.1.1",
+    "versionCode": 10101,
     "releaseDate": "2027-01-01",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 51065031,
-    "sha256": "ca14307a89e2eea57329cc91215ad3318463361c8e91435ebb1c6c64883fd38b",
+    "sizeBytes": 51081415,
+    "sha256": "633495e9ff16f92a3fb52cf2cc5c2e68f42e912ca2ff3277a4be6f40475995c4",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=qing-toolbox",
     "changelog": [
-      "新增「意见反馈」：在「我的」页可直接提交问题与建议，反馈会显示在官网反馈页。",
-      "「主题外观」入口更名为「设置」，反馈入口移到「我的」页，布局更清晰。",
-      "反馈提交自动附带 App 版本与设备型号，便于定位问题。"
+      "反馈页全面重构：改为应用内原生表单，不再依赖网页，解决部分机型 WebView 显示异常的问题。",
+      "提交失败自动重试，新增频率限制倒计时提示。",
+      "「主题外观」入口更名为「设置」，反馈入口移到「我的」页。",
+      "反馈提交仍自动附带版本号与设备型号，便于定位问题。"
     ]
   }
 }

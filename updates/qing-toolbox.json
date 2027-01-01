@@ -3,17 +3,17 @@
   "appId": "qing-toolbox",
   "packageName": "com.example.myapplication",
   "latest": {
-    "versionName": "1.0.1",
-    "versionCode": 10001,
-    "releaseDate": "2026-12-27",
+    "versionName": "1.1.0",
+    "versionCode": 10100,
+    "releaseDate": "2027-01-01",
     "minSupportedVersionCode": 1,
     "sizeBytes": 51065031,
-    "sha256": "362328e5060a772f0daa72f64bf966193d05a3533784452ba27b9c54d29c4f68",
+    "sha256": "ca14307a89e2eea57329cc91215ad3318463361c8e91435ebb1c6c64883fd38b",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=qing-toolbox",
     "changelog": [
-      "新增联网检查更新：每次启动自动检查一次，也可在设置页手动检查。",
-      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。",
-      "检查更新加入 10 秒超时保护，失败时在屏幕顶部提示「检查更新未成功」。"
+      "新增「意见反馈」：在「我的」页可直接提交问题与建议，反馈会显示在官网反馈页。",
+      "「主题外观」入口更名为「设置」，反馈入口移到「我的」页，布局更清晰。",
+      "反馈提交自动附带 App 版本与设备型号，便于定位问题。"
     ]
   }
 }

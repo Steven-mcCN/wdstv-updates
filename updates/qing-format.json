@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "appId": "qing-format",
+  "packageName": "com.wdstv.qingformat",
+  "latest": {
+    "versionName": "1.0.0",
+    "versionCode": 10000,
+    "releaseDate": "2027-01-02",
+    "minSupportedVersionCode": 1,
+    "sizeBytes": 6297128,
+    "sha256": "feb754fd23bf808158b2c300a72bfe01fd283c5f734014dd6772f6a7ef4bbf28",
+    "downloadUrl": "https://wdstv.wuaze.com/downloads/qing-format.apk?v=1.0.0",
+    "changelog": [
+      "首个正式版本，支持图片、音频、视频、PDF、TXT 与 MOBI、EPUB、DOCX、FB2、HTML 电子书文本的本地转换。",
+      "内置后台任务队列与转换历史，可重试、打开、分享、删除和清空。",
+      "支持多彩、简洁、液态三套主题与浅色、深色模式自由组合。",
+      "新增联网检查更新与应用内意见反馈。"
+    ]
+  }
+}

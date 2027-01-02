@@ -3,17 +3,17 @@
   "appId": "duanwang-buquan",
   "packageName": "com.duanwang.buquan",
   "latest": {
-    "versionName": "1.0.1",
-    "versionCode": 10001,
-    "releaseDate": "2026-12-27",
+    "versionName": "1.1.0",
+    "versionCode": 10100,
+    "releaseDate": "2027-01-02",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 6525379,
-    "sha256": "c3828b0475cde230593eb5760b9fb399c46cf16cd29fb3f6d1aa33a872b1749d",
+    "sizeBytes": 6541575,
+    "sha256": "dc1b690bdf642cccb73e7e08e45a282220cb6ff1b797efd765bab9ccafcf07a5",
     "downloadUrl": "https://wdstv.wuaze.com/downloads/download.php?file=duanwang-buquan",
     "changelog": [
-      "新增联网检查更新：每次启动自动检查一次，也可在首页「更多」菜单手动检查。",
-      "发现新版本时弹窗展示更新内容，点「立即更新」用浏览器下载安装。",
-      "检查更新加入 10 秒超时保护，失败时在屏幕顶部提示「检查更新未成功」。"
+      "新增应用内「意见反馈」：「我的」页进入反馈页，可直接向官网提交意见或问题。",
+      "反馈附版本号与设备型号，昵称选填，内容 2–200 字带字数统计。",
+      "提交有 10 分钟冷却，频繁时显示倒计时，失败会给出提示。"
     ]
   }
 }

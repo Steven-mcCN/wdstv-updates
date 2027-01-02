@@ -3,18 +3,18 @@
   "appId": "qing-format",
   "packageName": "com.wdstv.qingformat",
   "latest": {
-    "versionName": "1.0.0",
-    "versionCode": 10000,
+    "versionName": "1.1.0",
+    "versionCode": 10100,
     "releaseDate": "2027-01-02",
     "minSupportedVersionCode": 1,
-    "sizeBytes": 6297128,
-    "sha256": "feb754fd23bf808158b2c300a72bfe01fd283c5f734014dd6772f6a7ef4bbf28",
-    "downloadUrl": "https://wdstv.wuaze.com/downloads/qing-format.apk?v=1.0.0",
+    "sizeBytes": 6322012,
+    "sha256": "0962017e7cc0d23761da9e28d47906f93c0344f909567e622e594f4ba43b473c",
+    "downloadUrl": "https://wdstv.wuaze.com/downloads/qing-format.apk?v=1.1.0",
     "changelog": [
-      "首个正式版本，支持图片、音频、视频、PDF、TXT 与 MOBI、EPUB、DOCX、FB2、HTML 电子书文本的本地转换。",
-      "内置后台任务队列与转换历史，可重试、打开、分享、删除和清空。",
-      "支持多彩、简洁、液态三套主题与浅色、深色模式自由组合。",
-      "新增联网检查更新与应用内意见反馈。"
+      "首页新增文件选择区，选好文件后按文件类型自动推荐可转换的工具，并可直接把文件带入工具页。",
+      "推荐会排除与源文件同格式的输出和本机不支持的编码器，不支持的格式会给出明确提示；搜索时提供分类筛选标签。",
+      "支持一次选择多个文件，切换页面后保留已选文件与推荐结果；完整工具分区网格继续保留。",
+      "新增 MOBI、AZW、EPUB、DOCX、FB2、HTML 转 TXT 与 TXT 转 EPUB、MOBI 的本地电子书转换，并更换全新应用图标。"
     ]
   }
 }
